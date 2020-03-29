@@ -1,6 +1,6 @@
 # Jekyll Resources
 
-[Our website])(https://bipsgatech.github.io/) is written within a Jekyll framework. Here are some resources to help with understanding how Jekyll works in order to develop and maintain the website. Jekyll essentially works by converting markdown files to HTML, which allows for easy editing and adding of posts, as well as a large amount of customization without much complexity.
+[Our website](https://bipsgatech.github.io/) is written within a Jekyll framework. Here are some resources to help with understanding how Jekyll works in order to develop and maintain the website. Jekyll essentially works by converting markdown files to HTML, which allows for easy editing and adding of posts, as well as a large amount of customization without much complexity.
 
 - [Here's](https://jekyllrb.com/tutorials/orderofinterpretation/) an overview how Jekyll works under the hood i.e. the order the variables are interpreted within the static site generator.
 
