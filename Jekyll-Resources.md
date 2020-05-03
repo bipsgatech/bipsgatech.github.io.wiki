@@ -15,3 +15,5 @@
 - How to set up ["Jekyll Collections"](https://jekyllrb.com/docs/collections/), first found in [this](https://stackoverflow.com/questions/33163141/jekyll-pagination-on-multiple-pages) stackoverflow question.
 
 - [Pagination in Jekyll](https://jekyllrb.com/docs/pagination/)
+
+- [Includes](https://jekyllrb.com/docs/includes/) in Jekyll
