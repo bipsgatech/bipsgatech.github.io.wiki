@@ -1,5 +1,3 @@
-# Live Test Site Protocol
-
 **Purpose of protocol**: Edits to the BiPS website need to be tested before they can be added to the live site. To avoid a lot of git wrangling and all members needing to set up a local jekyll environment, edits to the website can be tested live in a test site that will also be hosted out of the the BiPS github.
 
 ## Setup steps for live test website
