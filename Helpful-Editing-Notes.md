@@ -24,7 +24,6 @@ main:
   - title: "Resources"
     url: /resources
 ```
-The first part of the tag, `href="{{ site.baseurl }}/"` deliniates what the url to the tab will be. The second part, i.e `Home`, is what the title of the tab will be.
 
 ## Adding a page under a new tab
 
