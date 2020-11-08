@@ -2,15 +2,27 @@
 
 ## Adding a new tab to the website
 
-Page titles are created in `_layouts/default.html`:  
+Page titles are created in `_data/navigation.yml`:  
 
 ```html
-            <nav>
-              <a href="{{ site.baseurl }}/">Home</a>
-              <a href="{{ site.baseurl }}/about-us">About Us</a>
-              <a href="{{ site.baseurl }}/blog">Blog</a>
-              <a href="{{ site.baseurl }}/events">Events</a>
-              <a href="{{ site.baseurl }}/search">Search</a>
+# main links
+main:
+  # - title: "Quick-Start Guide"
+  #   url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
+  # - title: "Sample Posts"
+  #   url: /year-archive/
+  # - title: "Sample Collections"
+  #   url: /collection-archive/
+  # - title: "Sitemap"
+  #   url: /sitemap/
+  - title: "Home"
+    url: /
+  - title: "About Us"
+    url: /about
+  - title: "Journal Club"
+    url: /journal-club
+  - title: "Resources"
+    url: /resources
 ```
 The first part of the tag, `href="{{ site.baseurl }}/"` deliniates what the url to the tab will be. The second part, i.e `Home`, is what the title of the tab will be.
 
